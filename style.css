@@ -1,0 +1,58 @@
+/*General Styles*/
+body {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+    background-color:blanchedalmond(127, 134, 28);
+    color:rgb(39, 8, 8) ;
+    line-height: 2;
+}
+/* Container Styling */
+.container {
+    max-width: 750px;
+    background-color: rgb(236, 236, 77)
+(240, 208, 169);
+    margin:1.5%;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgb(109, 22, 22);
+}
+/* Header */
+header {
+    text-align:left;
+    margin: 10px;
+}
+
+header h1 {
+    color: rgb(48, 5, 5);
+}
+
+header p {
+    font-style: italic;
+    color: rgb(65, 15, 15);
+}
+
+/* Lists */
+ul {
+    list-style-type:disc;
+    padding-left: 0.5cm;
+}
+
+/* profile pic */
+img  {
+    width: 200px;
+    height: auto;
+    border-radius: 90%;
+    margin: auto;
+
+}
+ul li{
+    margin: 9px 0;
+}
+/* Links */
+a {
+    color: rgb(19, 10, 10);
+    text-decoration: underline;
+}
+
+a:hover{
+    text-decoration: solid;
+}
