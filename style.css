@@ -1,11 +1,12 @@
 /*General Styles*/
 body {
-    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    background: linear-gradient(135deg, #a2d5f2, #07689f);
-    color: #00334e;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Sea.jpg/1280px-Sea.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: rgb(39, 8, 8);
     line-height: 2;
-    margin: 0;
-    padding: 0;
 }
 
 /* Keyframes for fade in animation */
